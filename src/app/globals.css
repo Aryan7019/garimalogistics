@@ -16,6 +16,10 @@
 }
 
 :root {
+  --font-plus-jakarta-sans: "Plus Jakarta Sans";
+  --font-inter: "Inter";
+  --font-cormorant-garamond: "Cormorant Garamond";
+  --font-jetbrains-mono: "JetBrains Mono";
   --brand: #076d4b;
   --brand-dark: #044a32;
   --brand-emerald: #10b981;
