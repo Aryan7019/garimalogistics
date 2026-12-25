@@ -2,7 +2,7 @@ export const COMPANY = {
   name: "Garima Logistics",
   tagline: "Business Beyond Boundaries",
   foundedYear: 2005,
-  website: "https://www.garimalogistics.com",
+  website: "https://www.garimalogistics.org",
   tollFree: "0120-425-4974",
   tollFreeHref: "tel:01204254974",
   whatsappNumber: "919811686652",
