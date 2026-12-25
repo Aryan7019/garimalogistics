@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand: #076d4b;
+  --color-brand-dark: #044a32;
+  --color-brand-light: #10b981;
+  --color-brand-mint: #e9f5ef;
+  --color-brand-wash: #f4f9f6;
+  --color-brand-border: #d8e7df;
+  --color-gold: #c9a24b;
+  --color-ink: #0f1f18;
+  --color-muted: #4b5e56;
+  --font-sans: var(--font-plus-jakarta-sans), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant-garamond), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+:root {
+  --brand: #076d4b;
+  --brand-dark: #044a32;
+  --brand-emerald: #10b981;
+  --brand-mint: #edf6f1;
+  --surface: #ffffff;
+  --surface-subtle: #f6faf8;
+  --border-subtle: #e2ebe6;
+  --ink: #0f1f18;
+  --muted: #4b5e56;
+  --gold: #c9a24b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Faint architectural blueprint dot-grid for the Timeline section */
+.bg-blueprint-dots {
+  background-color: #ffffff;
+  background-image: radial-gradient(#d5e5dc 1.15px, transparent 1.15px);
+  background-size: 22px 22px;
+}
+
+/* Smooth GPU-composited infinite marquee for industries strip */
+@keyframes marquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle pulsing ring for map HQ beacon */
+@keyframes beacon-pulse {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.7;
+  }
+  75% {
+    transform: scale(2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-beacon {
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform, opacity;
+  animation: beacon-pulse 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Animated route flow dash */
+@keyframes dash-flow {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-route-flow {
+  stroke-dasharray: 6 6;
+  animation: dash-flow 1.8s linear infinite;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-beacon,
+  .animate-route-flow {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #f6faf8;
+}
+::-webkit-scrollbar-thumb {
+  background: #b7d1c4;
+  border-radius: 999px;
+  border: 2px solid #f6faf8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #076d4b;
+}
