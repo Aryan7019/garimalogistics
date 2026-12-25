@@ -9,7 +9,14 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Founded in 2005 by Sh. Satish Kumar Gupta as Trans India Roadlines, Garima Logistics delivers Pan-India multi-modal freight, ODC engineering, and 3PL warehousing.",
+    "Founded in 2005 by Sh. Satish Kumar Gupta as Trans India Roadlines, Garima Logistics delivers Pan-India road transportation, car rental service, and turnkey logistics.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About Us | Garima Logistics",
+    description:
+      "Our journey since 2005, leadership by Founder & Chairman Sh. Satish Kumar Gupta, Quality Policy, and Vision.",
+    url: "/about",
+  },
 };
 
 export default function AboutPage() {

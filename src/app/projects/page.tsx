@@ -6,9 +6,16 @@ import { CheckCircle2, MapPin } from "lucide-react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Projects & Case Studies",
+  title: "Projects & Field Execution",
   description:
-    "Authentic field archive of Garima Logistics: Agartala cement plant shifting, Anand Vihar Railway Station, Jammu P-Way railway sleepers, multi-axle ODC transformers & North-East rigging.",
+    "Executed transportation & project archive of Garima Logistics: Agartala cement plant shifting, Anand Vihar Railway Station, Jammu P-Way railway sleepers, multi-axle ODC transformers & North-East rigging.",
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    title: "Projects & Field Execution | Garima Logistics",
+    description:
+      "Cement plant shifting in Agartala, Anand Vihar & Jammu railway projects, multi-axle ODC hauls and North-East rigging.",
+    url: "/projects",
+  },
 };
 
 export default function ProjectsPage() {

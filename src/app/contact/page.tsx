@@ -6,7 +6,14 @@ import { QuoteForm } from "@/components/sections/QuoteForm";
 export const metadata: Metadata = {
   title: "Contact & Connect",
   description:
-    "Reach Garima Logistics Central Customer Care (0120-425-4974), Ghaziabad HQ (Delhi–UP Border), WhatsApp, or submit a query directly via email.",
+    "Reach Garima Logistics Central Customer Care (0120-425-4974), Ghaziabad HQ (Delhi–UP Border), WhatsApp, or email garimalogistics@gmail.com.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact & Connect | Garima Logistics",
+    description:
+      "Customer Care 0120-425-4974, Head Office Ghaziabad (Delhi–UP Border), WhatsApp, and garimalogistics@gmail.com.",
+    url: "/contact",
+  },
 };
 
 export default async function ContactPage({

@@ -9,28 +9,57 @@ import { COMPANY } from "@/data/company";
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || COMPANY.website),
   title: {
-    default: "Garima Logistics — Business Beyond Boundaries | Pan-India ODC, Road & 3PL",
+    default: "Garima Logistics — Business Beyond Boundaries | Pan-India Transportation & Car Rental",
     template: "%s | Garima Logistics",
   },
   description:
-    "Garima Logistics (Est. 2005): Pan-India multi-modal logistics, heavy ODC engineering, railway project haulage, 3PL warehousing with proprietary WMS, and equipment hire. Customer Care: 0120-425-4974.",
+    "Garima Logistics (Est. 2005, Ghaziabad / Delhi–UP Border): Pan-India road transportation (FTL, LCV, containers), Car Rental Service (corporates, govt, NGOs, outstation & monthly), and turnkey project logistics. Call 0120-425-4974.",
   keywords: [
     "Garima Logistics",
+    "Garima Logistics Ghaziabad",
+    "road transportation India",
+    "FTL transport Delhi NCR",
+    "car rental service Ghaziabad",
+    "corporate car rental Delhi NCR",
+    "monthly car rental India",
+    "tempo traveller rental corporate",
+    "mini bus rental Ghaziabad",
     "ODC transport India",
     "North-East India project logistics",
-    "3PL warehousing Ghaziabad",
-    "FTL road transportation India",
-    "railway sleepers transport Jammu",
     "cement plant shifting Agartala",
-    "equipment hire cranes trailers India",
+    "railway sleepers transport Jammu",
+    "3PL warehousing Delhi UP border",
+    "truck transport Lucknow Varanasi Patna",
+    "logistics company Ernakulam",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     title: "Garima Logistics — Business Beyond Boundaries",
     description:
-      "Trusted Pan-India multi-modal freight, heavy ODC projects, railway logistics & 3PL warehousing since 2005.",
+      "Pan-India road transportation, Car Rental Service, turnkey project logistics & 3PL warehousing since 2005.",
+    url: "/",
     type: "website",
     locale: "en_IN",
     siteName: "Garima Logistics",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Garima Logistics — Business Beyond Boundaries",
+    description:
+      "Pan-India road transportation, Car Rental Service, turnkey project logistics & 3PL warehousing since 2005.",
   },
 };
 
@@ -39,24 +68,53 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || COMPANY.website;
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "LogisticsBusiness",
+    "@type": ["LocalBusiness", "Organization"],
     name: COMPANY.name,
-    url: COMPANY.website,
+    url: siteUrl,
+    logo: `${siteUrl}/icon.png`,
+    image: `${siteUrl}/opengraph-image.png`,
     telephone: "+91-120-425-4974",
+    email: COMPANY.email,
     foundingDate: "2005",
     slogan: COMPANY.tagline,
+    founder: {
+      "@type": "Person",
+      name: COMPANY.chairman.name,
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: `${COMPANY.hqAddress.line1}, ${COMPANY.hqAddress.line2}, ${COMPANY.hqAddress.line3}`,
       addressLocality: "Ghaziabad",
-      addressRegion: "UP",
+      addressRegion: "Uttar Pradesh",
       postalCode: "201006",
       addressCountry: "IN",
     },
-    areaServed: "IN",
-    email: COMPANY.email,
+    areaServed: {
+      "@type": "Country",
+      name: "India",
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: "+91-120-425-4974",
+      email: COMPANY.email,
+      contactType: "customer service",
+      areaServed: "IN",
+      availableLanguage: ["English", "Hindi"],
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Transportation & Car Rental Services",
+      itemListElement: [
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Road Transportation (FTL, LCV & Containers)" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Car Rental Service (Corporate, Government, NGO, Outstation & Monthly)" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "ODC & Heavy Industries Projects" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Third-Party Logistics (3PL) & WMS" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Material Handling Equipment Hire" } },
+      ],
+    },
   };
 
   return (

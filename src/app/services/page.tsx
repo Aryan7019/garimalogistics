@@ -8,6 +8,13 @@ export const metadata: Metadata = {
   title: "Services & Fleet",
   description:
     "Explore Garima Logistics services: Road Transportation (FTL/LCV/Containers), Car Rental Service (Corporate, Govt, NGO, Outstation & Monthly), ODC Projects, 3PL & WMS, and Equipment Hire.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    title: "Services & Fleet | Garima Logistics",
+    description:
+      "Pan-India Road Transportation, Car Rental Service (sedans, MPVs & mini buses), ODC project movements, 3PL & equipment hire.",
+    url: "/services",
+  },
 };
 
 export default function ServicesPage() {
