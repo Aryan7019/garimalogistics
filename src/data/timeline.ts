@@ -282,8 +282,8 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
         alt: "Multi-axle girder heavy haulage",
       },
       {
-        src: "/images/services/car-rental-mini-bus.jpg",
-        alt: "Corporate passenger mini bus rental service",
+        src: "/images/services/car-rental-innova.jpg",
+        alt: "Corporate car rental service — white MPV outside Indian office",
       },
     ],
     layout: "text-left",

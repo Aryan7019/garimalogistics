@@ -80,7 +80,7 @@ export const SERVICES: ServiceItem[] = [
       "We are committed to delivering safe, reliable and efficient car rental service through professional coordination, quality vehicles and customer-focused operations. Whether you require a single vehicle or multiple vehicles across different locations, we strive to provide solutions that meet your requirements.",
     sectors: ["Corporates", "Government Depts", "NGOs", "Educational Institutions", "Project Teams"],
     equipment: ["Sedans & MPVs (Innova style)", "Tempo Traveller / Mini Bus", "Monthly / Long-Term Fleet"],
-    image: "/images/services/car-rental-mini-bus.jpg",
+    image: "/images/services/car-rental-innova.jpg",
   },
   {
     id: "odc-projects",
