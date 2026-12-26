@@ -100,9 +100,9 @@ export function Timeline({ data }: TimelineProps) {
               </span>
             </h2>
             <p className="mt-2 max-w-xl text-sm text-[#4B5E56] sm:text-[15px]">
-              From a modest North India freight hub to turnkey Pan-India ODC, railway, and
-              3PL operations. Milestone details below are ready to update with your exact
-              year-by-year achievements anytime.
+              From our 2005 beginnings in North India and 2010 evolution into Garima
+              Logistics to Pan-India transportation, car rental, and turnkey project
+              execution.
             </p>
           </div>
 

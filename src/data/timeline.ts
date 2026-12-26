@@ -16,16 +16,10 @@ export interface TimelineMilestone {
   /** State IDs matching src/data/india-map.ts highlighted on the sticky mini-map as you scroll */
   activeStates: string[];
   activeRegionLabel: string;
-  /** Optional link to projects page */
   ctaHref?: string;
   ctaLabel?: string;
 }
 
-/**
- * ⭐ EDIT THIS FILE ANYTIME to drop in your exact year-by-year achievements,
- * real milestone dates, custom descriptions, and final photo filenames!
- * Everything in the 3-column Timeline updates automatically.
- */
 export const TIMELINE_MILESTONES: TimelineMilestone[] = [
   {
     id: "y-2005",
@@ -33,16 +27,16 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
     chapterLabel: "2005 · Foundation",
     badge: "EST. 2005 · THE FOUNDATION",
     badgeVariant: "gold",
-    title: "Founded as Trans India Roadlines",
+    title: "Started as Trans India Roadlines",
     description:
-      "Started operations in North India under the vision of Chairman Sh. Satish Kumar Gupta. [Placeholder — share your exact early achievement details & milestones anytime to update this chapter.]",
+      "Operations began in 2005 under Founder & Chairman Sh. Satish Kumar Gupta in North India. Built from modest beginnings as a major hub center for industrial commodities, the company focused on safety, speed, and dependable service from day one.",
     highlights: [
-      "North India hub center launched",
-      "Modest beginnings in commodity transport",
-      "Strong customer-first foundation established",
+      "North India established as the primary hub center",
+      "Reliable commodity & industrial road transport",
+      "Commitment to safety, cost efficiency & timely delivery",
     ],
     pills: ["North India Hub", "Est. 2005"],
-    locationTag: "Delhi NCR / North India",
+    locationTag: "North India",
     images: [
       {
         src: "/images/projects/odc-volvo-transformer.jpg",
@@ -54,32 +48,32 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
     activeRegionLabel: "North India Origin",
   },
   {
-    id: "y-2008",
-    year: "2008",
-    chapterLabel: "2008 · North & East",
-    badge: "REGIONAL EXPANSION",
-    badgeVariant: "emerald",
-    title: "Distribution Offices Across North & East India",
+    id: "y-2010",
+    year: "2010",
+    chapterLabel: "2010 · Rebranding",
+    badge: "BRAND MILESTONE · 2010",
+    badgeVariant: "gold",
+    title: "Renamed as Garima Logistics",
     description:
-      "Expanded from northern industrial belts into East India with dedicated branches, reliable vendor partnerships, and corporate FTL contracts. [Placeholder — update exact year & milestone details later.]",
+      "In 2010, the organization took on its identity as Garima Logistics — embracing the motto 'Business Beyond Boundaries' and broadening its presence with distribution offices across North and East India to serve growing corporate supply chains.",
     highlights: [
-      "Branch network expanded into East India",
-      "FTL, LCV & closed-body container solutions",
-      "Serving telecom, pharma, FMCG & cement brands",
+      "Transitioned to the Garima Logistics brand identity",
+      "Expanded distribution offices into North & East India",
+      "Built long-term trust with leading Indian corporates",
     ],
     stats: [
-      { value: "North + East", label: "Corridor Expansion" },
-      { value: "FTL & LCV", label: "Versatile Fleet" },
+      { value: "2010", label: "Renamed as Garima Logistics" },
+      { value: "North + East", label: "Distribution Offices" },
     ],
-    locationTag: "Delhi NCR · Kolkata · East Belt",
+    pills: ["Business Beyond Boundaries"],
     images: [
       {
-        src: "/images/projects/fleet-swaraj-mazda.jpg",
-        alt: "Dedicated corporate LCV distribution",
+        src: "/images/projects/agartala-garima-kiln.jpg",
+        alt: "Garima Logistics branded kiln cylinder transport",
       },
       {
-        src: "/images/projects/odc-ashok-vessel.jpg",
-        alt: "All-India Permit heavy haulage",
+        src: "/images/projects/fleet-swaraj-mazda.jpg",
+        alt: "Dedicated corporate road transportation vehicle",
       },
     ],
     layout: "media-left",
@@ -96,24 +90,25 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
       "odisha",
       "assam",
     ],
-    activeRegionLabel: "North & East Corridors",
+    activeRegionLabel: "North & East Expansion",
   },
   {
-    id: "y-2014",
-    year: "2014",
-    chapterLabel: "2014 · ODC & Rail",
-    badge: "FLAGSHIP ERA",
-    badgeVariant: "gold",
-    title: "Heavy ODC, Cement Plant & Railway Projects",
+    id: "key-projects",
+    year: "Field Work",
+    chapterLabel: "Projects & Terrain",
+    badge: "PROVEN EXECUTION",
+    badgeVariant: "emerald",
+    title: "Heavy Projects, Cement Plants & Railway Work",
     description:
-      "Scaled into turnkey project logistics—hauling oversized cement plant kilns to Agartala, heavy transformers on multi-axle modular trailers, and railway steel tracks across Anand Vihar and Jammu. [Update exact project years anytime.]",
+      "Took on demanding project movements across India — transporting a new cement plant to Agartala (West Tripura), handling steel rails at Anand Vihar Railway Station, moving P-Way sleepers through Jammu riverbeds, and rigging heavy transformers on multi-axle trailers.",
     highlights: [
-      "Icore Super Cement plant move to Agartala",
-      "Anand Vihar & Jammu P-Way railway execution",
+      "M/s Icore Super Cement plant transport to Agartala",
+      "Anand Vihar & Jammu P-Way railway project execution",
+      "Specialized project movements in North-East terrain",
     ],
     stats: [
       { value: "10+ Axle", label: "Modular Trailers" },
-      { value: "North-East", label: "Terrain Experts" },
+      { value: "North-East", label: "Terrain Experience" },
     ],
     pills: ["Agartala", "Jammu", "Anand Vihar"],
     images: [
@@ -130,8 +125,8 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
         alt: "Jammu P-Way railway sleepers riverbed operation",
       },
       {
-        src: "/images/projects/agartala-garima-kiln.jpg",
-        alt: "Garima Logistics Agartala cement kiln transport",
+        src: "/images/projects/hillside-crane-rigging.jpg",
+        alt: "North-East hillside heavy crane rigging",
       },
     ],
     layout: "media-left",
@@ -160,21 +155,21 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
     ],
     activeRegionLabel: "North, J&K & North-East",
     ctaHref: "/projects",
-    ctaLabel: "View Project Case Studies",
+    ctaLabel: "View Field Archive",
   },
   {
-    id: "y-2020",
-    year: "2020",
-    chapterLabel: "2020 · 3PL & Tech",
-    badge: "DIGITAL LOGISTICS",
+    id: "capabilities",
+    year: "Capabilities",
+    chapterLabel: "Tech & 3PL",
+    badge: "SYSTEMS & SUPPORT",
     badgeVariant: "emerald",
-    title: "3PL Warehousing, Proprietary WMS & ERP Integration",
+    title: "Technology-Backed Warehousing & Equipment Support",
     description:
-      "Strengthened enterprise supply chains with specialized 3PL warehouses, branch-wide ERP connectivity, and proprietary WMS software. [Update exact year & milestones later.]",
+      "Complemented core road transportation with specialized 3PL warehousing, proprietary warehouse and inventory management software, branch-wide ERP connectivity, and flexible material handling equipment hire for telecom, oil, and industrial clients.",
     highlights: [
-      "Online ERP uniting branches & leadership",
-      "Proprietary warehouse & inventory software",
-      "Dedicated telecom & oil sector patronage",
+      "Online ERP uniting branches and central management",
+      "Proprietary warehouse & inventory management software",
+      "Cranes, forklifts & trailers on project lease hire",
     ],
     images: [],
     layout: "features",
@@ -231,13 +226,13 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
     chapterLabel: "Present · Pan-India",
     badge: "PAN-INDIA NETWORK",
     badgeVariant: "emerald",
-    title: "Trusted Nationwide Logistics Partner",
+    title: "Transportation & Car Rental Across India",
     description:
-      "Connecting metros, state capitals, and industrial hubs from Kashmir to Kanyakumari and Gujarat to Tripura—with All-India customer care at 0120-425-4974. [Replace with your latest awards, tonnage & milestones.]",
+      "Today, Garima Logistics connects metros, state capitals, and industrial hubs across India — led by reliable Road Transportation and our Pan-India Car Rental Service for corporates, government departments, NGOs, and educational institutions.",
     highlights: [
-      "Full Pan-India industrial & metro coverage",
+      "Pan-India road transportation & FTL/LCV network",
+      "Car Rental Service: monthly, weekly, daily & on-demand",
       "Central customer care: 0120-425-4974",
-      "Committed to competitive, time-bound execution",
     ],
     stats: [
       { value: "End-to-End", label: "Turnkey Logistics" },
@@ -250,8 +245,8 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
         alt: "Multi-axle girder heavy haulage",
       },
       {
-        src: "/images/projects/jammu-truss-bridge.jpg",
-        alt: "Mountain railway infrastructure logistics",
+        src: "/images/services/car-rental-mini-bus.jpg",
+        alt: "Corporate passenger mini bus rental service",
       },
     ],
     layout: "text-left",
@@ -293,6 +288,6 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
     ],
     activeRegionLabel: "Full Pan-India Footprint",
     ctaHref: "/contact",
-    ctaLabel: "Partner With Us",
+    ctaLabel: "Connect With Us",
   },
 ];
