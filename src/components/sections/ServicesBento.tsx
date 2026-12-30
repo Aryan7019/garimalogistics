@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import {
   ArrowUpRight,
+  CarFront,
   Construction,
   Forklift,
   Warehouse,
@@ -28,13 +29,6 @@ export function ServicesBento() {
               </span>
             </h2>
           </div>
-          <Link
-            href="/car-rental"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#076D4B] hover:text-[#044A32]"
-          >
-            Explore Car Rental Service
-            <ArrowUpRight className="h-4 w-4" />
-          </Link>
         </div>
 
         {/* Balanced 5-Card Bento Grid */}
@@ -92,7 +86,7 @@ export function ServicesBento() {
             </Link>
           </motion.div>
 
-          {/* Row 1, Card 2: #2 Enhanced Car Rental Card with Photo + Gold JUST LAUNCHED badge */}
+          {/* Row 1, Card 2: #2 Car Rental Service (clean icon card, no image!) */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -102,32 +96,30 @@ export function ServicesBento() {
           >
             <Link
               href="/car-rental"
-              className="group relative flex h-full min-h-[255px] flex-col justify-between overflow-hidden rounded-2xl border border-[#B9DAC9] bg-[#EAF4EF] p-5 shadow-xs transition-all hover:border-[#076D4B] hover:shadow-[0_14px_34px_rgba(7,109,75,0.12)] sm:p-6"
+              className="group relative flex h-full min-h-[255px] flex-col justify-between overflow-hidden rounded-2xl border border-[#B9DAC9] bg-[#EAF4EF] p-7 shadow-xs transition-all hover:border-[#076D4B] hover:shadow-[0_14px_34px_rgba(7,109,75,0.12)] sm:p-8"
             >
               <div className="space-y-3.5">
-                <div className="relative overflow-hidden rounded-xl border border-[#C7DFD3] bg-white">
-                  <img
-                    src="/images/services/car-rental-innova.jpg"
-                    alt="Car Rental Service"
-                    loading="lazy"
-                    decoding="async"
-                    className="h-32 w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <span className="absolute left-2.5 top-2.5 inline-flex items-center rounded-full bg-[#C9A24B] px-2.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-wider text-[#0F1F18] shadow-xs">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white text-[#076D4B] shadow-xs">
+                    <CarFront className="h-5 w-5" />
+                  </div>
+                  <span className="inline-flex items-center rounded-full bg-[#C9A24B] px-2.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-wider text-[#0F1F18] shadow-xs">
                     Just Launched
                   </span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-[#0F1F18]">{carRental.title}</h3>
+                  <h3 className="text-xl font-bold text-[#0F1F18] sm:text-[1.35rem]">
+                    {carRental.title}
+                  </h3>
                   <p className="mt-0.5 font-serif italic text-[14.5px] text-[#076D4B]">
                     {carRental.tagline}
                   </p>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#3E534A]">
-                    Daily, weekly, monthly &amp; on-demand sedans, MPVs &amp; mini buses.
+                  <p className="mt-2 text-xs leading-relaxed text-[#3E534A] sm:text-[13px]">
+                    {carRental.summary}
                   </p>
                 </div>
               </div>
-              <div className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#076D4B]">
+              <div className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#076D4B]">
                 Explore Car Rental Page
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </div>

@@ -24,16 +24,10 @@ export function HeroConnectivity() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45 }}
-            className="flex flex-wrap items-center justify-center gap-2 lg:justify-start"
+            className="inline-flex items-center gap-2 rounded-full border border-[#D4E6DD] bg-[#EFF7F3] px-3.5 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#076D4B]"
           >
-            <Link
-              href="/car-rental"
-              className="group inline-flex items-center gap-2 rounded-full border border-[#CBE2D6] bg-[#EFF7F3] px-3.5 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#076D4B] transition hover:border-[#076D4B] hover:bg-[#E4F3EC]"
-            >
-              <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
-              New: Pan-India Car Rental Service
-              <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
-            </Link>
+            <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
+            Pan-India Logistics · Est. {COMPANY.foundedYear}
           </motion.div>
 
           <motion.h1
