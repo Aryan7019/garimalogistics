@@ -24,10 +24,16 @@ export function HeroConnectivity() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45 }}
-            className="inline-flex items-center gap-2 rounded-full border border-[#D4E6DD] bg-[#EFF7F3] px-3.5 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#076D4B]"
+            className="flex flex-wrap items-center justify-center gap-2 lg:justify-start"
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
-            Pan-India Logistics · Est. {COMPANY.foundedYear}
+            <Link
+              href="/car-rental"
+              className="group inline-flex items-center gap-2 rounded-full border border-[#CBE2D6] bg-[#EFF7F3] px-3.5 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#076D4B] transition hover:border-[#076D4B] hover:bg-[#E4F3EC]"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-[#10B981]" />
+              New: Pan-India Car Rental Service
+              <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </motion.div>
 
           <motion.h1
@@ -81,6 +87,37 @@ export function HeroConnectivity() {
               className="inline-flex items-center justify-center rounded-full border border-[#CBE0D6] bg-white px-6 py-3 text-sm font-semibold text-[#0F1F18] transition-all hover:border-[#076D4B] hover:text-[#076D4B]"
             >
               Connect With Us
+            </Link>
+          </motion.div>
+
+          {/* #6 Compact Hero Mini Launch Card */}
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: 0.38 }}
+            className="mx-auto max-w-md lg:mx-0"
+          >
+            <Link
+              href="/car-rental"
+              className="group flex items-center gap-3.5 rounded-2xl border border-[#DCE8E1] bg-[#F8FBF9] p-2.5 text-left transition hover:border-[#076D4B]/50 hover:bg-white hover:shadow-[0_8px_24px_rgba(7,109,75,0.08)]"
+            >
+              <img
+                src="/images/services/car-rental-innova.jpg"
+                alt="Car Rental Service"
+                className="h-14 w-22 shrink-0 rounded-xl object-cover"
+              />
+              <div className="min-w-0 flex-1">
+                <p className="font-mono text-[9.5px] font-bold uppercase tracking-wider text-[#9A7422]">
+                  Newly Launched
+                </p>
+                <p className="truncate text-xs font-bold text-[#0F1F18]">
+                  Car Rental Service
+                </p>
+                <p className="truncate text-[11px] text-[#4B5E56]">
+                  Corporates, Govt, NGOs &amp; Outstation
+                </p>
+              </div>
+              <ArrowRight className="mr-1.5 h-4 w-4 shrink-0 text-[#076D4B] transition-transform group-hover:translate-x-0.5" />
             </Link>
           </motion.div>
 

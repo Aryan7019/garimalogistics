@@ -5,7 +5,7 @@ import { COMPANY } from "@/data/company";
 
 const QUICK_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/services", label: "Services" },
+  { href: "/car-rental", label: "Car Rental" },
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

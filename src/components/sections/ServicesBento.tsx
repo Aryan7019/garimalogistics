@@ -4,7 +4,6 @@ import Link from "next/link";
 import { motion } from "motion/react";
 import {
   ArrowUpRight,
-  CarFront,
   Construction,
   Forklift,
   Warehouse,
@@ -30,10 +29,10 @@ export function ServicesBento() {
             </h2>
           </div>
           <Link
-            href="/services"
+            href="/car-rental"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#076D4B] hover:text-[#044A32]"
           >
-            Explore services &amp; fleet
+            Explore Car Rental Service
             <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>
@@ -49,7 +48,7 @@ export function ServicesBento() {
             className="lg:col-span-7"
           >
             <Link
-              href={`/services#${road.id}`}
+              href="/contact?service=transportation#quote"
               className="group relative flex h-full min-h-[255px] flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br from-[#076D4B] to-[#044A32] p-7 text-white shadow-[0_14px_34px_rgba(7,109,75,0.18)] transition-all hover:shadow-[0_18px_40px_rgba(7,109,75,0.26)] sm:p-8"
             >
               {/* Subtle brass-gold highway truck blueprint motif */}
@@ -87,13 +86,13 @@ export function ServicesBento() {
               </div>
 
               <div className="relative z-10 mt-6 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-white/95">
-                Explore FTL, LCV &amp; Container Fleet
+                Connect for Transportation
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </div>
             </Link>
           </motion.div>
 
-          {/* Row 1, Card 2: #2 Car Rental & Transportation Services (5 cols, prominent pale-mint accent!) */}
+          {/* Row 1, Card 2: #2 Enhanced Car Rental Card with Photo + Gold JUST LAUNCHED badge */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -102,30 +101,34 @@ export function ServicesBento() {
             className="lg:col-span-5"
           >
             <Link
-              href={`/services#${carRental.id}`}
-              className="group relative flex h-full min-h-[255px] flex-col justify-between overflow-hidden rounded-2xl border border-[#B9DAC9] bg-[#EAF4EF] p-7 shadow-xs transition-all hover:border-[#076D4B] hover:shadow-[0_14px_34px_rgba(7,109,75,0.1)] sm:p-8"
+              href="/car-rental"
+              className="group relative flex h-full min-h-[255px] flex-col justify-between overflow-hidden rounded-2xl border border-[#B9DAC9] bg-[#EAF4EF] p-5 shadow-xs transition-all hover:border-[#076D4B] hover:shadow-[0_14px_34px_rgba(7,109,75,0.12)] sm:p-6"
             >
               <div className="space-y-3.5">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white text-[#076D4B] shadow-xs">
-                    <CarFront className="h-5 w-5" />
-                  </div>
-                  <span className="inline-flex items-center rounded-full bg-white px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#076D4B] ring-1 ring-[#C7DFD3]">
-                    {carRental.badge}
+                <div className="relative overflow-hidden rounded-xl border border-[#C7DFD3] bg-white">
+                  <img
+                    src="/images/services/car-rental-innova.jpg"
+                    alt="Car Rental Service"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-32 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <span className="absolute left-2.5 top-2.5 inline-flex items-center rounded-full bg-[#C9A24B] px-2.5 py-0.5 font-mono text-[9.5px] font-bold uppercase tracking-wider text-[#0F1F18] shadow-xs">
+                    Just Launched
                   </span>
                 </div>
-                <h3 className="text-xl font-bold text-[#0F1F18] sm:text-[1.35rem]">
-                  {carRental.title}
-                </h3>
-                <p className="font-serif italic text-[15px] text-[#076D4B]">
-                  {carRental.tagline}
-                </p>
-                <p className="text-xs leading-relaxed text-[#3E534A] sm:text-[13px]">
-                  {carRental.summary}
-                </p>
+                <div>
+                  <h3 className="text-xl font-bold text-[#0F1F18]">{carRental.title}</h3>
+                  <p className="mt-0.5 font-serif italic text-[14.5px] text-[#076D4B]">
+                    {carRental.tagline}
+                  </p>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#3E534A]">
+                    Daily, weekly, monthly &amp; on-demand sedans, MPVs &amp; mini buses.
+                  </p>
+                </div>
               </div>
-              <div className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#076D4B]">
-                View Car Rental Service
+              <div className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#076D4B]">
+                Explore Car Rental Page
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </div>
             </Link>
@@ -133,10 +136,25 @@ export function ServicesBento() {
 
           {/* Row 2: 3 Balanced Crisp White Cards (ODC, 3PL, Equipment Hire) */}
           {[
-            { item: odc, Icon: Construction, cta: "View Executed Projects" },
-            { item: threePl, Icon: Warehouse, cta: "Explore 3PL Solutions" },
-            { item: equipment, Icon: Forklift, cta: "Request Equipment Lease" },
-          ].map(({ item, Icon, cta }, idx) => (
+            {
+              item: odc,
+              Icon: Construction,
+              cta: "View Executed Projects",
+              href: "/projects",
+            },
+            {
+              item: threePl,
+              Icon: Warehouse,
+              cta: "Connect With Our Team",
+              href: "/contact?service=transportation#quote",
+            },
+            {
+              item: equipment,
+              Icon: Forklift,
+              cta: "Inquire for Equipment",
+              href: "/contact?service=transportation#quote",
+            },
+          ].map(({ item, Icon, cta, href }, idx) => (
             <motion.div
               key={item.id}
               initial={{ opacity: 0, y: 18 }}
@@ -146,7 +164,7 @@ export function ServicesBento() {
               className="lg:col-span-4"
             >
               <Link
-                href={`/services#${item.id}`}
+                href={href}
                 className="group flex h-full min-h-[210px] flex-col justify-between rounded-2xl border border-[#DCE8E1] bg-white p-6 shadow-xs transition-all hover:border-[#076D4B]/45 hover:shadow-[0_12px_30px_rgba(7,109,75,0.07)] sm:p-7"
               >
                 <div className="space-y-3.5">

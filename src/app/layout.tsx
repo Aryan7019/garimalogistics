@@ -3,6 +3,8 @@ import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
+import { AnnouncementBar } from "@/components/ui/AnnouncementBar";
+import { LaunchPopup } from "@/components/ui/LaunchPopup";
 import { MotionProvider } from "@/components/providers/MotionProvider";
 import { COMPANY } from "@/data/company";
 
@@ -147,9 +149,11 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <MotionProvider>
+          <AnnouncementBar />
           <Navbar />
           <main>{children}</main>
           <Footer />
+          <LaunchPopup />
           <FloatingWhatsApp />
         </MotionProvider>
       </body>
